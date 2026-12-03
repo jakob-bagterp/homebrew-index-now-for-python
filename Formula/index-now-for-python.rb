@@ -3,8 +3,8 @@ class IndexNowForPython < Formula
 
   desc "Makes it easy to submit URLs to the IndexNow API of various search engines"
   homepage "https://github.com/jakob-bagterp/index-now-for-python"
-  url "https://github.com/jakob-bagterp/index-now-for-python/releases/download/v1.1.3/index_now_for_python-1.1.3.tar.gz"
-  sha256 "65d0881f619a81359790cef7365fba3616bd2320b56e110ea58f8f1cb0b69632"
+  url "https://github.com/jakob-bagterp/index-now-for-python/releases/download/v1.1.4/index_now_for_python-1.1.4.tar.gz"
+  sha256 "304adef579d6da8a41d787e39f555ef91b62b893836ce73ee9d1efcdcf814b33"
   license "MIT"
 
   depends_on "python@3.11"
