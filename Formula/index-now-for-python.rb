@@ -3,8 +3,8 @@ class IndexNowForPython < Formula
 
   desc "Makes it easy to submit URLs to the IndexNow API of various search engines"
   homepage "https://github.com/jakob-bagterp/index-now-for-python"
-  url "https://github.com/jakob-bagterp/index-now-for-python/releases/download/v1.1.4/index_now_for_python-1.1.4.tar.gz"
-  sha256 "304adef579d6da8a41d787e39f555ef91b62b893836ce73ee9d1efcdcf814b33"
+  url "https://github.com/jakob-bagterp/index-now-for-python/releases/download/v1.2.0/index_now_for_python-1.2.0.tar.gz"
+  sha256 "fc1c9fc8b679e56113b37817c22a30fbae531659d55530bfa8b7524f6bcbccb8"
   license "MIT"
 
   depends_on "python@3.11"
@@ -32,8 +32,8 @@ class IndexNowForPython < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz"
-    sha256 "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "lxml" do
